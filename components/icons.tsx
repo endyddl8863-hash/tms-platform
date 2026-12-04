@@ -56,6 +56,24 @@ export function NavIcon({ name, className = "h-5 w-5" }: IconProps) {
           <path d="M14 14.7c1.1-.7 2.4-1 3.8-1 1.8 0 3.3.8 4.2 2.3" />
         </svg>
       );
+    case "ai-assistant":
+      return (
+        <svg {...props}>
+          <rect x="5" y="6" width="14" height="11" rx="3" />
+          <circle cx="9.5" cy="11.5" r="1.1" fill="currentColor" stroke="none" />
+          <circle cx="14.5" cy="11.5" r="1.1" fill="currentColor" stroke="none" />
+          <path d="M9 15.2c.8.7 1.7 1 3 1s2.2-.3 3-1" />
+          <path d="M12 3.5v2.5M8 19.5h8" />
+        </svg>
+      );
+    case "ai-branch-manager":
+      return (
+        <svg {...props}>
+          <path d="M4.5 19.5V8.5L12 4l7.5 4.5v11" />
+          <path d="M9 19.5v-5h6v5" />
+          <path d="M9.5 11h.01M12 11h.01M14.5 11h.01" />
+        </svg>
+      );
     case "recruiting":
       return (
         <svg {...props}>

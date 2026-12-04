@@ -9,6 +9,8 @@ export type NavIconName =
   | "organization"
   | "mp"
   | "customers"
+  | "ai-assistant"
+  | "ai-branch-manager"
   | "recruiting"
   | "education"
   | "kpi"
@@ -19,6 +21,8 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "조직관리", href: "/organization", icon: "organization" },
   { label: "MP관리", href: "/mp", icon: "mp" },
   { label: "고객관리", href: "/customers", icon: "customers" },
+  { label: "🤖 AI 보험비서", href: "/ai-assistant", icon: "ai-assistant" },
+  { label: "AI 지점장", href: "/ai-branch-manager", icon: "ai-branch-manager" },
   { label: "리쿠르팅", href: "/recruiting", icon: "recruiting" },
   { label: "교육", href: "/education", icon: "education" },
   { label: "KPI", href: "/kpi", icon: "kpi" },
